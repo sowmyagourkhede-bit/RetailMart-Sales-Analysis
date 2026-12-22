@@ -1,0 +1,501 @@
+OrderID,OrderDate,CustomerID,ProductID,ProductName,Category,Region,Quantity,UnitPrice,UnitCost
+O0001,1/13/2025,C032,P002,Smartphone,Electronics,South,3,22000,17000
+O0002,2/22/2025,C012,P003,Headphones,Electronics,Central,5,2500,1500
+O0003,1/17/2025,C012,P007,Pen Set,Stationery,South,1,150,80
+O0004,9/16/2025,C004,P004,Office Chair,Furniture,Central,5,6500,4300
+O0005,11/29/2025,C054,P004,Office Chair,Furniture,South,5,6500,4300
+O0006,10/29/2025,C001,P008,Water Bottle,Accessories,South,3,500,280
+O0007,6/24/2025,C020,P007,Pen Set,Stationery,South,3,150,80
+O0008,2/22/2025,C049,P006,Notebook Pack,Stationery,North,1,300,180
+O0009,6/26/2025,C034,P006,Notebook Pack,Stationery,North,5,300,180
+O0010,10/2/2025,C049,P008,Water Bottle,Accessories,North,1,500,280
+O0011,5/31/2025,C047,P009,Backpack,Accessories,Central,5,1800,1100
+O0012,12/27/2025,C006,P004,Office Chair,Furniture,South,1,6500,4300
+O0013,2/10/2025,C013,P005,Study Table,Furniture,West,2,8000,5600
+O0014,8/21/2025,C021,P005,Study Table,Furniture,East,3,8000,5600
+O0015,4/18/2025,C010,P006,Notebook Pack,Stationery,Central,3,300,180
+O0016,10/1/2025,C021,P003,Headphones,Electronics,West,2,2500,1500
+O0017,5/19/2025,C029,P007,Pen Set,Stationery,East,5,150,80
+O0018,4/28/2025,C041,P001,Laptop,Electronics,West,1,55000,44000
+O0019,2/3/2025,C073,P005,Study Table,Furniture,East,2,8000,5600
+O0020,12/2/2025,C051,P004,Office Chair,Furniture,West,4,6500,4300
+O0021,5/16/2025,C032,P003,Headphones,Electronics,Central,2,2500,1500
+O0022,5/15/2025,C055,P009,Backpack,Accessories,Central,5,1800,1100
+O0023,7/5/2025,C018,P007,Pen Set,Stationery,Central,2,150,80
+O0024,2/16/2025,C015,P008,Water Bottle,Accessories,South,1,500,280
+O0025,12/15/2025,C077,P003,Headphones,Electronics,North,4,2500,1500
+O0026,7/15/2025,C060,P007,Pen Set,Stationery,Central,5,150,80
+O0027,10/11/2025,C015,P005,Study Table,Furniture,Central,1,8000,5600
+O0028,11/25/2025,C015,P005,Study Table,Furniture,East,3,8000,5600
+O0029,3/22/2025,C001,P007,Pen Set,Stationery,East,4,150,80
+O0030,4/2/2025,C014,P009,Backpack,Accessories,East,5,1800,1100
+O0031,11/8/2025,C020,P009,Backpack,Accessories,East,2,1800,1100
+O0032,10/4/2025,C001,P003,Headphones,Electronics,Central,5,2500,1500
+O0033,9/8/2025,C015,P006,Notebook Pack,Stationery,East,1,300,180
+O0034,5/3/2025,C031,P005,Study Table,Furniture,Central,1,8000,5600
+O0035,2/13/2025,C009,P002,Smartphone,Electronics,Central,4,22000,17000
+O0036,3/7/2025,C071,P003,Headphones,Electronics,South,4,2500,1500
+O0037,9/28/2025,C055,P005,Study Table,Furniture,South,5,8000,5600
+O0038,12/20/2025,C040,P009,Backpack,Accessories,West,2,1800,1100
+O0039,8/13/2025,C058,P006,Notebook Pack,Stationery,North,5,300,180
+O0040,4/26/2025,C044,P004,Office Chair,Furniture,North,1,6500,4300
+O0041,10/11/2025,C076,P010,Printer,Electronics,South,2,12000,9000
+O0042,2/6/2025,C030,P001,Laptop,Electronics,North,1,55000,44000
+O0043,6/19/2025,C066,P001,Laptop,Electronics,South,1,55000,44000
+O0044,12/9/2025,C028,P005,Study Table,Furniture,Central,4,8000,5600
+O0045,10/20/2025,C061,P003,Headphones,Electronics,South,5,2500,1500
+O0046,7/28/2025,C013,P008,Water Bottle,Accessories,North,2,500,280
+O0047,7/1/2025,C053,P007,Pen Set,Stationery,West,4,150,80
+O0048,12/11/2025,C008,P001,Laptop,Electronics,West,1,55000,44000
+O0049,2/25/2025,C025,P006,Notebook Pack,Stationery,South,2,300,180
+O0050,8/18/2025,C055,P009,Backpack,Accessories,South,2,1800,1100
+O0051,8/25/2025,C010,P005,Study Table,Furniture,West,2,8000,5600
+O0052,2/20/2025,C070,P009,Backpack,Accessories,North,1,1800,1100
+O0053,5/2/2025,C053,P002,Smartphone,Electronics,West,2,22000,17000
+O0054,4/20/2025,C008,P008,Water Bottle,Accessories,South,4,500,280
+O0055,1/2/2025,C034,P007,Pen Set,Stationery,West,4,150,80
+O0056,8/5/2025,C063,P005,Study Table,Furniture,South,5,8000,5600
+O0057,6/1/2025,C008,P004,Office Chair,Furniture,Central,2,6500,4300
+O0058,2/1/2025,C008,P009,Backpack,Accessories,North,3,1800,1100
+O0059,9/2/2025,C068,P010,Printer,Electronics,South,5,12000,9000
+O0060,9/18/2025,C024,P001,Laptop,Electronics,North,1,55000,44000
+O0061,2/4/2025,C052,P010,Printer,Electronics,North,2,12000,9000
+O0062,5/7/2025,C077,P010,Printer,Electronics,North,5,12000,9000
+O0063,2/11/2025,C075,P010,Printer,Electronics,Central,4,12000,9000
+O0064,6/11/2025,C027,P009,Backpack,Accessories,East,3,1800,1100
+O0065,5/16/2025,C017,P004,Office Chair,Furniture,East,4,6500,4300
+O0066,6/11/2025,C002,P008,Water Bottle,Accessories,West,1,500,280
+O0067,10/16/2025,C010,P010,Printer,Electronics,Central,1,12000,9000
+O0068,9/17/2025,C017,P004,Office Chair,Furniture,East,3,6500,4300
+O0069,5/6/2025,C037,P002,Smartphone,Electronics,South,3,22000,17000
+O0070,10/6/2025,C079,P008,Water Bottle,Accessories,Central,3,500,280
+O0071,12/8/2025,C039,P001,Laptop,Electronics,North,5,55000,44000
+O0072,5/16/2025,C014,P003,Headphones,Electronics,Central,1,2500,1500
+O0073,5/20/2025,C078,P003,Headphones,Electronics,South,3,2500,1500
+O0074,4/15/2025,C065,P006,Notebook Pack,Stationery,West,3,300,180
+O0075,1/27/2025,C055,P005,Study Table,Furniture,East,1,8000,5600
+O0076,1/2/2025,C017,P001,Laptop,Electronics,East,3,55000,44000
+O0077,8/15/2025,C055,P003,Headphones,Electronics,Central,5,2500,1500
+O0078,2/27/2025,C020,P001,Laptop,Electronics,Central,1,55000,44000
+O0079,7/9/2025,C071,P001,Laptop,Electronics,South,5,55000,44000
+O0080,3/7/2025,C040,P007,Pen Set,Stationery,East,1,150,80
+O0081,7/3/2025,C032,P001,Laptop,Electronics,North,2,55000,44000
+O0082,10/14/2025,C080,P006,Notebook Pack,Stationery,South,4,300,180
+O0083,3/25/2025,C053,P004,Office Chair,Furniture,North,2,6500,4300
+O0084,6/20/2025,C032,P003,Headphones,Electronics,East,4,2500,1500
+O0085,12/26/2025,C049,P003,Headphones,Electronics,North,1,2500,1500
+O0086,4/24/2025,C059,P008,Water Bottle,Accessories,East,2,500,280
+O0087,4/27/2025,C004,P005,Study Table,Furniture,South,2,8000,5600
+O0088,6/18/2025,C009,P007,Pen Set,Stationery,East,3,150,80
+O0089,11/25/2025,C052,P006,Notebook Pack,Stationery,Central,5,300,180
+O0090,1/15/2025,C034,P006,Notebook Pack,Stationery,South,1,300,180
+O0091,5/16/2025,C014,P010,Printer,Electronics,Central,1,12000,9000
+O0092,6/26/2025,C056,P007,Pen Set,Stationery,Central,3,150,80
+O0093,3/1/2025,C074,P009,Backpack,Accessories,South,4,1800,1100
+O0094,1/23/2025,C001,P005,Study Table,Furniture,Central,4,8000,5600
+O0095,12/18/2025,C047,P009,Backpack,Accessories,West,2,1800,1100
+O0096,12/7/2025,C080,P002,Smartphone,Electronics,East,3,22000,17000
+O0097,6/3/2025,C040,P002,Smartphone,Electronics,West,5,22000,17000
+O0098,7/26/2025,C071,P006,Notebook Pack,Stationery,South,3,300,180
+O0099,8/4/2025,C023,P004,Office Chair,Furniture,Central,4,6500,4300
+O0100,6/4/2025,C071,P010,Printer,Electronics,North,4,12000,9000
+O0101,5/27/2025,C056,P005,Study Table,Furniture,Central,2,8000,5600
+O0102,12/2/2025,C060,P010,Printer,Electronics,West,3,12000,9000
+O0103,12/12/2025,C066,P008,Water Bottle,Accessories,West,2,500,280
+O0104,12/4/2025,C037,P003,Headphones,Electronics,Central,1,2500,1500
+O0105,6/21/2025,C031,P010,Printer,Electronics,East,1,12000,9000
+O0106,4/12/2025,C004,P004,Office Chair,Furniture,North,2,6500,4300
+O0107,9/1/2025,C010,P004,Office Chair,Furniture,West,5,6500,4300
+O0108,11/19/2025,C025,P007,Pen Set,Stationery,West,5,150,80
+O0109,7/24/2025,C019,P008,Water Bottle,Accessories,North,2,500,280
+O0110,8/6/2025,C023,P002,Smartphone,Electronics,Central,2,22000,17000
+O0111,1/26/2025,C032,P008,Water Bottle,Accessories,North,5,500,280
+O0112,3/10/2025,C068,P008,Water Bottle,Accessories,Central,4,500,280
+O0113,6/12/2025,C079,P010,Printer,Electronics,Central,4,12000,9000
+O0114,10/8/2025,C021,P007,Pen Set,Stationery,West,4,150,80
+O0115,5/13/2025,C036,P008,Water Bottle,Accessories,Central,2,500,280
+O0116,11/17/2025,C036,P008,Water Bottle,Accessories,West,2,500,280
+O0117,5/27/2025,C035,P002,Smartphone,Electronics,East,2,22000,17000
+O0118,10/4/2025,C018,P006,Notebook Pack,Stationery,South,1,300,180
+O0119,7/16/2025,C028,P004,Office Chair,Furniture,North,2,6500,4300
+O0120,7/28/2025,C070,P007,Pen Set,Stationery,West,3,150,80
+O0121,2/1/2025,C054,P007,Pen Set,Stationery,West,2,150,80
+O0122,12/23/2025,C074,P010,Printer,Electronics,West,1,12000,9000
+O0123,1/4/2025,C039,P008,Water Bottle,Accessories,West,3,500,280
+O0124,10/3/2025,C078,P007,Pen Set,Stationery,South,5,150,80
+O0125,4/23/2025,C056,P008,Water Bottle,Accessories,West,3,500,280
+O0126,7/19/2025,C052,P001,Laptop,Electronics,South,3,55000,44000
+O0127,3/7/2025,C069,P008,Water Bottle,Accessories,North,5,500,280
+O0128,10/31/2025,C004,P007,Pen Set,Stationery,North,5,150,80
+O0129,3/11/2025,C024,P007,Pen Set,Stationery,North,4,150,80
+O0130,7/14/2025,C028,P005,Study Table,Furniture,West,3,8000,5600
+O0131,6/22/2025,C036,P006,Notebook Pack,Stationery,West,4,300,180
+O0132,2/11/2025,C003,P005,Study Table,Furniture,Central,4,8000,5600
+O0133,6/29/2025,C009,P001,Laptop,Electronics,North,2,55000,44000
+O0134,5/7/2025,C003,P001,Laptop,Electronics,Central,2,55000,44000
+O0135,5/3/2025,C061,P003,Headphones,Electronics,North,2,2500,1500
+O0136,4/22/2025,C033,P010,Printer,Electronics,East,4,12000,9000
+O0137,11/7/2025,C015,P003,Headphones,Electronics,South,5,2500,1500
+O0138,2/25/2025,C004,P005,Study Table,Furniture,East,5,8000,5600
+O0139,12/13/2025,C051,P010,Printer,Electronics,South,4,12000,9000
+O0140,10/31/2025,C014,P002,Smartphone,Electronics,East,2,22000,17000
+O0141,3/3/2025,C006,P010,Printer,Electronics,East,5,12000,9000
+O0142,8/8/2025,C009,P009,Backpack,Accessories,Central,3,1800,1100
+O0143,1/7/2025,C063,P006,Notebook Pack,Stationery,North,4,300,180
+O0144,7/5/2025,C020,P007,Pen Set,Stationery,West,4,150,80
+O0145,9/25/2025,C079,P003,Headphones,Electronics,Central,3,2500,1500
+O0146,8/27/2025,C076,P008,Water Bottle,Accessories,East,4,500,280
+O0147,5/6/2025,C036,P006,Notebook Pack,Stationery,West,1,300,180
+O0148,8/26/2025,C079,P004,Office Chair,Furniture,West,5,6500,4300
+O0149,1/15/2025,C042,P006,Notebook Pack,Stationery,South,4,300,180
+O0150,4/19/2025,C034,P008,Water Bottle,Accessories,East,3,500,280
+O0151,11/2/2025,C072,P005,Study Table,Furniture,North,3,8000,5600
+O0152,4/8/2025,C031,P009,Backpack,Accessories,West,1,1800,1100
+O0153,10/12/2025,C061,P008,Water Bottle,Accessories,West,2,500,280
+O0154,1/9/2025,C038,P008,Water Bottle,Accessories,South,1,500,280
+O0155,12/21/2025,C040,P007,Pen Set,Stationery,Central,2,150,80
+O0156,8/31/2025,C068,P006,Notebook Pack,Stationery,East,5,300,180
+O0157,10/9/2025,C046,P007,Pen Set,Stationery,West,3,150,80
+O0158,6/6/2025,C030,P005,Study Table,Furniture,North,3,8000,5600
+O0159,6/11/2025,C069,P004,Office Chair,Furniture,South,1,6500,4300
+O0160,4/21/2025,C036,P004,Office Chair,Furniture,Central,4,6500,4300
+O0161,11/2/2025,C013,P009,Backpack,Accessories,South,3,1800,1100
+O0162,4/27/2025,C023,P005,Study Table,Furniture,East,3,8000,5600
+O0163,12/29/2025,C017,P001,Laptop,Electronics,East,5,55000,44000
+O0164,1/28/2025,C038,P001,Laptop,Electronics,South,5,55000,44000
+O0165,2/22/2025,C074,P008,Water Bottle,Accessories,East,1,500,280
+O0166,9/3/2025,C044,P008,Water Bottle,Accessories,South,4,500,280
+O0167,5/10/2025,C015,P001,Laptop,Electronics,North,4,55000,44000
+O0168,9/9/2025,C074,P007,Pen Set,Stationery,North,1,150,80
+O0169,3/18/2025,C039,P003,Headphones,Electronics,North,5,2500,1500
+O0170,3/2/2025,C054,P004,Office Chair,Furniture,Central,5,6500,4300
+O0171,11/13/2025,C067,P010,Printer,Electronics,West,2,12000,9000
+O0172,8/15/2025,C076,P008,Water Bottle,Accessories,West,3,500,280
+O0173,10/19/2025,C008,P005,Study Table,Furniture,Central,5,8000,5600
+O0174,4/17/2025,C034,P002,Smartphone,Electronics,North,2,22000,17000
+O0175,5/3/2025,C071,P003,Headphones,Electronics,North,2,2500,1500
+O0176,1/2/2025,C058,P003,Headphones,Electronics,Central,4,2500,1500
+O0177,5/30/2025,C030,P008,Water Bottle,Accessories,East,1,500,280
+O0178,12/26/2025,C010,P005,Study Table,Furniture,South,4,8000,5600
+O0179,11/17/2025,C026,P005,Study Table,Furniture,West,5,8000,5600
+O0180,10/6/2025,C020,P002,Smartphone,Electronics,East,2,22000,17000
+O0181,2/6/2025,C022,P003,Headphones,Electronics,East,1,2500,1500
+O0182,10/19/2025,C057,P010,Printer,Electronics,North,3,12000,9000
+O0183,12/19/2025,C052,P008,Water Bottle,Accessories,East,3,500,280
+O0184,10/4/2025,C057,P009,Backpack,Accessories,North,4,1800,1100
+O0185,1/21/2025,C042,P010,Printer,Electronics,Central,4,12000,9000
+O0186,1/14/2025,C030,P005,Study Table,Furniture,Central,1,8000,5600
+O0187,1/11/2025,C074,P010,Printer,Electronics,North,3,12000,9000
+O0188,8/29/2025,C057,P003,Headphones,Electronics,East,5,2500,1500
+O0189,10/27/2025,C063,P003,Headphones,Electronics,North,4,2500,1500
+O0190,6/28/2025,C043,P008,Water Bottle,Accessories,East,4,500,280
+O0191,3/24/2025,C053,P002,Smartphone,Electronics,West,3,22000,17000
+O0192,12/6/2025,C071,P005,Study Table,Furniture,North,4,8000,5600
+O0193,2/15/2025,C033,P008,Water Bottle,Accessories,East,3,500,280
+O0194,7/26/2025,C001,P002,Smartphone,Electronics,Central,5,22000,17000
+O0195,7/31/2025,C025,P008,Water Bottle,Accessories,Central,1,500,280
+O0196,11/15/2025,C057,P006,Notebook Pack,Stationery,North,4,300,180
+O0197,5/17/2025,C017,P004,Office Chair,Furniture,East,5,6500,4300
+O0198,12/24/2025,C016,P008,Water Bottle,Accessories,North,4,500,280
+O0199,5/3/2025,C040,P010,Printer,Electronics,Central,2,12000,9000
+O0200,10/10/2025,C012,P001,Laptop,Electronics,South,4,55000,44000
+O0201,8/25/2025,C020,P002,Smartphone,Electronics,West,1,22000,17000
+O0202,9/18/2025,C054,P005,Study Table,Furniture,West,3,8000,5600
+O0203,5/5/2025,C071,P008,Water Bottle,Accessories,South,4,500,280
+O0204,4/8/2025,C066,P007,Pen Set,Stationery,South,5,150,80
+O0205,5/22/2025,C044,P002,Smartphone,Electronics,Central,4,22000,17000
+O0206,1/2/2025,C039,P005,Study Table,Furniture,Central,3,8000,5600
+O0207,12/4/2025,C020,P010,Printer,Electronics,West,4,12000,9000
+O0208,9/5/2025,C043,P009,Backpack,Accessories,Central,3,1800,1100
+O0209,7/13/2025,C042,P009,Backpack,Accessories,South,4,1800,1100
+O0210,10/20/2025,C030,P004,Office Chair,Furniture,West,4,6500,4300
+O0211,6/12/2025,C049,P001,Laptop,Electronics,West,4,55000,44000
+O0212,9/11/2025,C017,P003,Headphones,Electronics,Central,1,2500,1500
+O0213,6/19/2025,C057,P010,Printer,Electronics,North,1,12000,9000
+O0214,8/22/2025,C019,P009,Backpack,Accessories,West,1,1800,1100
+O0215,2/8/2025,C034,P003,Headphones,Electronics,East,4,2500,1500
+O0216,12/21/2025,C011,P010,Printer,Electronics,East,4,12000,9000
+O0217,7/14/2025,C063,P009,Backpack,Accessories,Central,3,1800,1100
+O0218,11/13/2025,C031,P001,Laptop,Electronics,East,1,55000,44000
+O0219,2/16/2025,C013,P004,Office Chair,Furniture,North,4,6500,4300
+O0220,3/27/2025,C004,P008,Water Bottle,Accessories,North,3,500,280
+O0221,1/29/2025,C046,P006,Notebook Pack,Stationery,East,3,300,180
+O0222,3/16/2025,C068,P007,Pen Set,Stationery,West,2,150,80
+O0223,12/16/2025,C022,P010,Printer,Electronics,South,2,12000,9000
+O0224,11/9/2025,C080,P002,Smartphone,Electronics,South,4,22000,17000
+O0225,10/26/2025,C030,P008,Water Bottle,Accessories,West,2,500,280
+O0226,8/24/2025,C002,P005,Study Table,Furniture,West,3,8000,5600
+O0227,12/13/2025,C021,P005,Study Table,Furniture,North,5,8000,5600
+O0228,6/26/2025,C039,P008,Water Bottle,Accessories,West,5,500,280
+O0229,8/22/2025,C026,P005,Study Table,Furniture,West,3,8000,5600
+O0230,2/24/2025,C049,P008,Water Bottle,Accessories,Central,2,500,280
+O0231,10/22/2025,C038,P006,Notebook Pack,Stationery,North,3,300,180
+O0232,5/21/2025,C073,P007,Pen Set,Stationery,North,1,150,80
+O0233,9/12/2025,C030,P010,Printer,Electronics,Central,3,12000,9000
+O0234,4/23/2025,C080,P006,Notebook Pack,Stationery,East,2,300,180
+O0235,11/18/2025,C006,P003,Headphones,Electronics,East,1,2500,1500
+O0236,1/18/2025,C047,P008,Water Bottle,Accessories,South,5,500,280
+O0237,6/1/2025,C054,P002,Smartphone,Electronics,South,3,22000,17000
+O0238,3/9/2025,C047,P004,Office Chair,Furniture,Central,5,6500,4300
+O0239,5/20/2025,C033,P009,Backpack,Accessories,West,2,1800,1100
+O0240,6/23/2025,C060,P005,Study Table,Furniture,North,1,8000,5600
+O0241,4/26/2025,C072,P003,Headphones,Electronics,East,4,2500,1500
+O0242,7/22/2025,C034,P002,Smartphone,Electronics,Central,1,22000,17000
+O0243,8/21/2025,C034,P002,Smartphone,Electronics,Central,3,22000,17000
+O0244,11/23/2025,C014,P007,Pen Set,Stationery,South,3,150,80
+O0245,1/13/2025,C072,P008,Water Bottle,Accessories,East,5,500,280
+O0246,4/24/2025,C060,P010,Printer,Electronics,East,1,12000,9000
+O0247,3/1/2025,C006,P007,Pen Set,Stationery,North,2,150,80
+O0248,9/10/2025,C013,P005,Study Table,Furniture,South,1,8000,5600
+O0249,3/11/2025,C059,P009,Backpack,Accessories,East,4,1800,1100
+O0250,8/3/2025,C020,P009,Backpack,Accessories,West,5,1800,1100
+O0251,9/8/2025,C053,P002,Smartphone,Electronics,East,5,22000,17000
+O0252,12/20/2025,C028,P001,Laptop,Electronics,West,3,55000,44000
+O0253,5/1/2025,C013,P008,Water Bottle,Accessories,East,3,500,280
+O0254,11/27/2025,C008,P009,Backpack,Accessories,West,3,1800,1100
+O0255,4/8/2025,C059,P005,Study Table,Furniture,North,1,8000,5600
+O0256,11/25/2025,C003,P004,Office Chair,Furniture,North,5,6500,4300
+O0257,5/5/2025,C073,P006,Notebook Pack,Stationery,South,2,300,180
+O0258,10/11/2025,C076,P002,Smartphone,Electronics,South,2,22000,17000
+O0259,6/18/2025,C077,P004,Office Chair,Furniture,North,2,6500,4300
+O0260,3/16/2025,C070,P005,Study Table,Furniture,East,2,8000,5600
+O0261,2/26/2025,C017,P003,Headphones,Electronics,North,1,2500,1500
+O0262,5/2/2025,C042,P006,Notebook Pack,Stationery,North,5,300,180
+O0263,5/16/2025,C017,P003,Headphones,Electronics,West,1,2500,1500
+O0264,2/28/2025,C061,P009,Backpack,Accessories,West,1,1800,1100
+O0265,9/20/2025,C014,P006,Notebook Pack,Stationery,West,5,300,180
+O0266,4/24/2025,C006,P009,Backpack,Accessories,Central,5,1800,1100
+O0267,8/23/2025,C008,P005,Study Table,Furniture,West,1,8000,5600
+O0268,8/7/2025,C063,P007,Pen Set,Stationery,West,1,150,80
+O0269,2/11/2025,C078,P002,Smartphone,Electronics,South,3,22000,17000
+O0270,3/6/2025,C080,P002,Smartphone,Electronics,Central,3,22000,17000
+O0271,12/31/2025,C049,P009,Backpack,Accessories,Central,3,1800,1100
+O0272,5/31/2025,C065,P009,Backpack,Accessories,Central,4,1800,1100
+O0273,2/20/2025,C071,P007,Pen Set,Stationery,South,1,150,80
+O0274,8/20/2025,C053,P007,Pen Set,Stationery,East,2,150,80
+O0275,7/24/2025,C013,P008,Water Bottle,Accessories,East,4,500,280
+O0276,6/10/2025,C048,P007,Pen Set,Stationery,South,3,150,80
+O0277,2/4/2025,C011,P008,Water Bottle,Accessories,North,1,500,280
+O0278,2/19/2025,C017,P007,Pen Set,Stationery,Central,3,150,80
+O0279,10/28/2025,C072,P001,Laptop,Electronics,East,5,55000,44000
+O0280,7/30/2025,C055,P002,Smartphone,Electronics,North,3,22000,17000
+O0281,11/4/2025,C046,P005,Study Table,Furniture,North,3,8000,5600
+O0282,9/17/2025,C020,P010,Printer,Electronics,West,2,12000,9000
+O0283,2/25/2025,C072,P004,Office Chair,Furniture,East,3,6500,4300
+O0284,5/23/2025,C029,P002,Smartphone,Electronics,West,5,22000,17000
+O0285,11/15/2025,C072,P009,Backpack,Accessories,North,5,1800,1100
+O0286,12/3/2025,C004,P010,Printer,Electronics,South,3,12000,9000
+O0287,12/26/2025,C044,P005,Study Table,Furniture,East,3,8000,5600
+O0288,4/3/2025,C073,P001,Laptop,Electronics,West,2,55000,44000
+O0289,3/14/2025,C012,P002,Smartphone,Electronics,Central,1,22000,17000
+O0290,7/12/2025,C059,P004,Office Chair,Furniture,East,4,6500,4300
+O0291,7/9/2025,C042,P003,Headphones,Electronics,Central,3,2500,1500
+O0292,2/13/2025,C020,P010,Printer,Electronics,South,1,12000,9000
+O0293,1/26/2025,C035,P010,Printer,Electronics,West,1,12000,9000
+O0294,9/6/2025,C057,P007,Pen Set,Stationery,West,5,150,80
+O0295,4/21/2025,C015,P005,Study Table,Furniture,East,5,8000,5600
+O0296,2/26/2025,C076,P007,Pen Set,Stationery,West,3,150,80
+O0297,12/8/2025,C006,P009,Backpack,Accessories,South,3,1800,1100
+O0298,11/3/2025,C001,P007,Pen Set,Stationery,South,1,150,80
+O0299,4/19/2025,C033,P005,Study Table,Furniture,East,2,8000,5600
+O0300,3/3/2025,C064,P006,Notebook Pack,Stationery,West,1,300,180
+O0301,3/8/2025,C069,P003,Headphones,Electronics,South,4,2500,1500
+O0302,10/14/2025,C010,P009,Backpack,Accessories,West,3,1800,1100
+O0303,8/12/2025,C059,P001,Laptop,Electronics,North,1,55000,44000
+O0304,10/22/2025,C074,P006,Notebook Pack,Stationery,West,4,300,180
+O0305,5/29/2025,C052,P007,Pen Set,Stationery,North,1,150,80
+O0306,3/29/2025,C059,P006,Notebook Pack,Stationery,East,5,300,180
+O0307,8/12/2025,C032,P002,Smartphone,Electronics,West,1,22000,17000
+O0308,7/25/2025,C011,P010,Printer,Electronics,West,5,12000,9000
+O0309,6/23/2025,C043,P005,Study Table,Furniture,South,2,8000,5600
+O0310,9/19/2025,C068,P002,Smartphone,Electronics,Central,1,22000,17000
+O0311,6/28/2025,C019,P004,Office Chair,Furniture,South,3,6500,4300
+O0312,3/16/2025,C026,P002,Smartphone,Electronics,South,3,22000,17000
+O0313,3/20/2025,C023,P010,Printer,Electronics,West,1,12000,9000
+O0314,10/16/2025,C058,P008,Water Bottle,Accessories,Central,5,500,280
+O0315,6/15/2025,C020,P010,Printer,Electronics,West,3,12000,9000
+O0316,8/29/2025,C039,P002,Smartphone,Electronics,East,4,22000,17000
+O0317,1/29/2025,C065,P010,Printer,Electronics,North,3,12000,9000
+O0318,8/25/2025,C005,P005,Study Table,Furniture,North,4,8000,5600
+O0319,5/27/2025,C012,P006,Notebook Pack,Stationery,Central,1,300,180
+O0320,9/17/2025,C060,P010,Printer,Electronics,Central,4,12000,9000
+O0321,1/22/2025,C074,P009,Backpack,Accessories,South,4,1800,1100
+O0322,11/6/2025,C065,P006,Notebook Pack,Stationery,South,4,300,180
+O0323,8/19/2025,C044,P001,Laptop,Electronics,North,1,55000,44000
+O0324,11/27/2025,C006,P009,Backpack,Accessories,South,2,1800,1100
+O0325,8/13/2025,C067,P008,Water Bottle,Accessories,Central,5,500,280
+O0326,7/6/2025,C037,P003,Headphones,Electronics,West,3,2500,1500
+O0327,6/23/2025,C007,P007,Pen Set,Stationery,East,5,150,80
+O0328,6/18/2025,C072,P002,Smartphone,Electronics,West,1,22000,17000
+O0329,5/10/2025,C020,P005,Study Table,Furniture,East,5,8000,5600
+O0330,10/26/2025,C045,P002,Smartphone,Electronics,East,2,22000,17000
+O0331,3/8/2025,C011,P007,Pen Set,Stationery,East,5,150,80
+O0332,7/12/2025,C017,P009,Backpack,Accessories,Central,3,1800,1100
+O0333,11/27/2025,C066,P002,Smartphone,Electronics,East,4,22000,17000
+O0334,7/5/2025,C024,P001,Laptop,Electronics,South,3,55000,44000
+O0335,9/6/2025,C029,P006,Notebook Pack,Stationery,South,2,300,180
+O0336,2/9/2025,C013,P003,Headphones,Electronics,Central,3,2500,1500
+O0337,9/27/2025,C044,P009,Backpack,Accessories,Central,1,1800,1100
+O0338,11/2/2025,C020,P003,Headphones,Electronics,South,4,2500,1500
+O0339,12/21/2025,C022,P003,Headphones,Electronics,West,5,2500,1500
+O0340,7/30/2025,C031,P001,Laptop,Electronics,West,3,55000,44000
+O0341,5/26/2025,C030,P010,Printer,Electronics,Central,4,12000,9000
+O0342,6/8/2025,C025,P004,Office Chair,Furniture,East,4,6500,4300
+O0343,8/14/2025,C037,P010,Printer,Electronics,West,4,12000,9000
+O0344,9/28/2025,C021,P009,Backpack,Accessories,South,4,1800,1100
+O0345,3/12/2025,C007,P010,Printer,Electronics,West,3,12000,9000
+O0346,10/11/2025,C067,P006,Notebook Pack,Stationery,North,1,300,180
+O0347,2/12/2025,C035,P005,Study Table,Furniture,West,2,8000,5600
+O0348,3/17/2025,C012,P009,Backpack,Accessories,South,4,1800,1100
+O0349,6/28/2025,C054,P008,Water Bottle,Accessories,North,1,500,280
+O0350,9/15/2025,C031,P007,Pen Set,Stationery,West,3,150,80
+O0351,7/11/2025,C004,P002,Smartphone,Electronics,East,2,22000,17000
+O0352,11/29/2025,C019,P002,Smartphone,Electronics,South,3,22000,17000
+O0353,5/27/2025,C018,P001,Laptop,Electronics,West,4,55000,44000
+O0354,11/12/2025,C011,P008,Water Bottle,Accessories,North,1,500,280
+O0355,4/21/2025,C071,P005,Study Table,Furniture,Central,2,8000,5600
+O0356,8/5/2025,C037,P009,Backpack,Accessories,South,1,1800,1100
+O0357,3/4/2025,C031,P005,Study Table,Furniture,West,1,8000,5600
+O0358,8/23/2025,C015,P010,Printer,Electronics,West,1,12000,9000
+O0359,10/2/2025,C066,P010,Printer,Electronics,Central,1,12000,9000
+O0360,3/15/2025,C055,P004,Office Chair,Furniture,North,3,6500,4300
+O0361,6/30/2025,C074,P010,Printer,Electronics,West,2,12000,9000
+O0362,12/7/2025,C068,P003,Headphones,Electronics,East,1,2500,1500
+O0363,9/27/2025,C065,P002,Smartphone,Electronics,Central,5,22000,17000
+O0364,1/11/2025,C061,P009,Backpack,Accessories,North,4,1800,1100
+O0365,7/11/2025,C003,P007,Pen Set,Stationery,East,3,150,80
+O0366,6/26/2025,C014,P002,Smartphone,Electronics,Central,2,22000,17000
+O0367,3/10/2025,C046,P006,Notebook Pack,Stationery,Central,1,300,180
+O0368,11/26/2025,C060,P006,Notebook Pack,Stationery,West,2,300,180
+O0369,3/11/2025,C059,P003,Headphones,Electronics,North,1,2500,1500
+O0370,4/14/2025,C026,P005,Study Table,Furniture,North,1,8000,5600
+O0371,6/8/2025,C051,P006,Notebook Pack,Stationery,Central,5,300,180
+O0372,5/10/2025,C025,P008,Water Bottle,Accessories,East,1,500,280
+O0373,1/25/2025,C035,P006,Notebook Pack,Stationery,North,3,300,180
+O0374,8/12/2025,C057,P006,Notebook Pack,Stationery,West,4,300,180
+O0375,4/6/2025,C064,P006,Notebook Pack,Stationery,East,4,300,180
+O0376,5/17/2025,C055,P009,Backpack,Accessories,North,1,1800,1100
+O0377,11/5/2025,C070,P007,Pen Set,Stationery,East,2,150,80
+O0378,2/22/2025,C042,P006,Notebook Pack,Stationery,East,1,300,180
+O0379,8/17/2025,C055,P005,Study Table,Furniture,South,5,8000,5600
+O0380,6/29/2025,C006,P008,Water Bottle,Accessories,East,4,500,280
+O0381,8/11/2025,C008,P010,Printer,Electronics,North,3,12000,9000
+O0382,7/6/2025,C021,P007,Pen Set,Stationery,North,5,150,80
+O0383,11/8/2025,C005,P003,Headphones,Electronics,South,4,2500,1500
+O0384,5/1/2025,C047,P002,Smartphone,Electronics,West,3,22000,17000
+O0385,1/17/2025,C020,P010,Printer,Electronics,West,5,12000,9000
+O0386,7/10/2025,C010,P006,Notebook Pack,Stationery,Central,4,300,180
+O0387,9/29/2025,C051,P003,Headphones,Electronics,East,3,2500,1500
+O0388,5/8/2025,C004,P005,Study Table,Furniture,South,1,8000,5600
+O0389,9/23/2025,C072,P008,Water Bottle,Accessories,North,4,500,280
+O0390,5/14/2025,C028,P005,Study Table,Furniture,Central,4,8000,5600
+O0391,12/22/2025,C026,P005,Study Table,Furniture,North,4,8000,5600
+O0392,2/7/2025,C023,P003,Headphones,Electronics,West,4,2500,1500
+O0393,12/16/2025,C045,P002,Smartphone,Electronics,North,3,22000,17000
+O0394,10/5/2025,C039,P009,Backpack,Accessories,South,3,1800,1100
+O0395,7/5/2025,C029,P003,Headphones,Electronics,North,5,2500,1500
+O0396,3/13/2025,C064,P004,Office Chair,Furniture,North,2,6500,4300
+O0397,10/11/2025,C048,P006,Notebook Pack,Stationery,West,5,300,180
+O0398,3/8/2025,C012,P009,Backpack,Accessories,North,5,1800,1100
+O0399,7/23/2025,C068,P005,Study Table,Furniture,West,4,8000,5600
+O0400,10/22/2025,C017,P007,Pen Set,Stationery,East,1,150,80
+O0401,8/19/2025,C067,P002,Smartphone,Electronics,East,4,22000,17000
+O0402,10/10/2025,C024,P003,Headphones,Electronics,South,5,2500,1500
+O0403,9/15/2025,C016,P007,Pen Set,Stationery,Central,1,150,80
+O0404,6/5/2025,C021,P003,Headphones,Electronics,East,2,2500,1500
+O0405,6/27/2025,C037,P004,Office Chair,Furniture,North,5,6500,4300
+O0406,4/11/2025,C036,P005,Study Table,Furniture,South,5,8000,5600
+O0407,11/11/2025,C012,P005,Study Table,Furniture,Central,5,8000,5600
+O0408,10/31/2025,C020,P003,Headphones,Electronics,South,5,2500,1500
+O0409,11/6/2025,C073,P010,Printer,Electronics,North,3,12000,9000
+O0410,2/11/2025,C074,P001,Laptop,Electronics,East,1,55000,44000
+O0411,10/20/2025,C080,P004,Office Chair,Furniture,North,4,6500,4300
+O0412,11/18/2025,C038,P008,Water Bottle,Accessories,East,5,500,280
+O0413,5/6/2025,C039,P008,Water Bottle,Accessories,West,4,500,280
+O0414,12/19/2025,C021,P002,Smartphone,Electronics,West,1,22000,17000
+O0415,9/5/2025,C027,P007,Pen Set,Stationery,East,4,150,80
+O0416,3/15/2025,C041,P010,Printer,Electronics,East,3,12000,9000
+O0417,3/8/2025,C066,P007,Pen Set,Stationery,Central,3,150,80
+O0418,6/13/2025,C060,P002,Smartphone,Electronics,North,2,22000,17000
+O0419,8/19/2025,C019,P005,Study Table,Furniture,North,2,8000,5600
+O0420,5/29/2025,C079,P001,Laptop,Electronics,West,4,55000,44000
+O0421,3/23/2025,C074,P004,Office Chair,Furniture,East,3,6500,4300
+O0422,3/23/2025,C066,P004,Office Chair,Furniture,West,4,6500,4300
+O0423,6/7/2025,C003,P008,Water Bottle,Accessories,North,4,500,280
+O0424,9/16/2025,C031,P007,Pen Set,Stationery,South,4,150,80
+O0425,6/30/2025,C007,P010,Printer,Electronics,East,1,12000,9000
+O0426,11/2/2025,C037,P008,Water Bottle,Accessories,Central,4,500,280
+O0427,2/25/2025,C018,P001,Laptop,Electronics,East,4,55000,44000
+O0428,7/26/2025,C006,P006,Notebook Pack,Stationery,West,3,300,180
+O0429,10/19/2025,C025,P001,Laptop,Electronics,East,5,55000,44000
+O0430,5/28/2025,C050,P009,Backpack,Accessories,Central,1,1800,1100
+O0431,10/9/2025,C080,P008,Water Bottle,Accessories,Central,3,500,280
+O0432,3/7/2025,C051,P002,Smartphone,Electronics,East,1,22000,17000
+O0433,10/13/2025,C019,P006,Notebook Pack,Stationery,South,3,300,180
+O0434,9/18/2025,C065,P010,Printer,Electronics,North,4,12000,9000
+O0435,1/20/2025,C043,P001,Laptop,Electronics,West,2,55000,44000
+O0436,8/22/2025,C078,P009,Backpack,Accessories,Central,2,1800,1100
+O0437,6/17/2025,C041,P003,Headphones,Electronics,South,5,2500,1500
+O0438,11/12/2025,C076,P007,Pen Set,Stationery,East,3,150,80
+O0439,9/18/2025,C063,P009,Backpack,Accessories,Central,5,1800,1100
+O0440,9/1/2025,C048,P005,Study Table,Furniture,East,1,8000,5600
+O0441,8/2/2025,C040,P002,Smartphone,Electronics,North,5,22000,17000
+O0442,8/31/2025,C075,P010,Printer,Electronics,Central,3,12000,9000
+O0443,1/27/2025,C062,P004,Office Chair,Furniture,South,5,6500,4300
+O0444,11/19/2025,C049,P009,Backpack,Accessories,South,5,1800,1100
+O0445,1/17/2025,C015,P004,Office Chair,Furniture,South,5,6500,4300
+O0446,8/14/2025,C054,P001,Laptop,Electronics,South,3,55000,44000
+O0447,12/20/2025,C053,P007,Pen Set,Stationery,Central,2,150,80
+O0448,8/30/2025,C018,P010,Printer,Electronics,Central,1,12000,9000
+O0449,10/15/2025,C062,P004,Office Chair,Furniture,Central,3,6500,4300
+O0450,6/10/2025,C059,P007,Pen Set,Stationery,Central,2,150,80
+O0451,10/7/2025,C034,P006,Notebook Pack,Stationery,Central,3,300,180
+O0452,4/9/2025,C036,P008,Water Bottle,Accessories,Central,2,500,280
+O0453,4/26/2025,C037,P005,Study Table,Furniture,South,3,8000,5600
+O0454,6/12/2025,C045,P008,Water Bottle,Accessories,Central,4,500,280
+O0455,5/28/2025,C074,P005,Study Table,Furniture,Central,1,8000,5600
+O0456,7/22/2025,C019,P007,Pen Set,Stationery,East,3,150,80
+O0457,5/28/2025,C045,P001,Laptop,Electronics,West,1,55000,44000
+O0458,9/3/2025,C026,P005,Study Table,Furniture,Central,2,8000,5600
+O0459,10/15/2025,C018,P005,Study Table,Furniture,North,3,8000,5600
+O0460,10/28/2025,C032,P010,Printer,Electronics,North,2,12000,9000
+O0461,4/26/2025,C007,P009,Backpack,Accessories,North,2,1800,1100
+O0462,6/19/2025,C013,P007,Pen Set,Stationery,South,4,150,80
+O0463,10/9/2025,C053,P001,Laptop,Electronics,West,2,55000,44000
+O0464,11/30/2025,C037,P008,Water Bottle,Accessories,East,2,500,280
+O0465,11/27/2025,C012,P005,Study Table,Furniture,Central,1,8000,5600
+O0466,10/1/2025,C023,P004,Office Chair,Furniture,West,1,6500,4300
+O0467,1/19/2025,C064,P003,Headphones,Electronics,South,4,2500,1500
+O0468,1/20/2025,C039,P005,Study Table,Furniture,Central,1,8000,5600
+O0469,2/24/2025,C037,P010,Printer,Electronics,West,3,12000,9000
+O0470,9/26/2025,C018,P009,Backpack,Accessories,Central,4,1800,1100
+O0471,5/20/2025,C015,P008,Water Bottle,Accessories,East,2,500,280
+O0472,8/23/2025,C024,P003,Headphones,Electronics,North,3,2500,1500
+O0473,6/1/2025,C025,P006,Notebook Pack,Stationery,South,5,300,180
+O0474,11/24/2025,C055,P010,Printer,Electronics,Central,4,12000,9000
+O0475,2/14/2025,C013,P006,Notebook Pack,Stationery,South,4,300,180
+O0476,9/2/2025,C032,P003,Headphones,Electronics,North,3,2500,1500
+O0477,7/16/2025,C058,P005,Study Table,Furniture,East,2,8000,5600
+O0478,6/4/2025,C074,P006,Notebook Pack,Stationery,North,5,300,180
+O0479,12/1/2025,C031,P005,Study Table,Furniture,North,3,8000,5600
+O0480,8/27/2025,C021,P002,Smartphone,Electronics,West,3,22000,17000
+O0481,12/27/2025,C016,P009,Backpack,Accessories,East,3,1800,1100
+O0482,11/11/2025,C029,P006,Notebook Pack,Stationery,South,2,300,180
+O0483,3/20/2025,C078,P008,Water Bottle,Accessories,East,4,500,280
+O0484,12/26/2025,C061,P007,Pen Set,Stationery,Central,5,150,80
+O0485,5/7/2025,C011,P004,Office Chair,Furniture,Central,5,6500,4300
+O0486,9/28/2025,C010,P008,Water Bottle,Accessories,Central,3,500,280
+O0487,2/1/2025,C065,P002,Smartphone,Electronics,South,5,22000,17000
+O0488,10/2/2025,C022,P010,Printer,Electronics,East,2,12000,9000
+O0489,8/15/2025,C027,P009,Backpack,Accessories,Central,1,1800,1100
+O0490,2/16/2025,C058,P008,Water Bottle,Accessories,North,5,500,280
+O0491,3/9/2025,C054,P008,Water Bottle,Accessories,West,5,500,280
+O0492,1/30/2025,C060,P010,Printer,Electronics,East,5,12000,9000
+O0493,7/22/2025,C001,P001,Laptop,Electronics,South,3,55000,44000
+O0494,2/7/2025,C055,P010,Printer,Electronics,East,1,12000,9000
+O0495,10/5/2025,C009,P002,Smartphone,Electronics,West,1,22000,17000
+O0496,5/27/2025,C024,P001,Laptop,Electronics,South,4,55000,44000
+O0497,7/11/2025,C058,P007,Pen Set,Stationery,West,4,150,80
+O0498,2/11/2025,C018,P007,Pen Set,Stationery,East,5,150,80
+O0499,4/2/2025,C051,P002,Smartphone,Electronics,Central,5,22000,17000
+O0500,4/25/2025,C003,P003,Headphones,Electronics,East,1,2500,1500
